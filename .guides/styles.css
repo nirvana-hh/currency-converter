@@ -1,0 +1,26 @@
+@import "https://s3.amazonaws.com/ecornell/Codio/CSS/styles.css";
+@import "https://ecornell.s3.amazonaws.com/Codio/Courses/CIS550s/CIS55x_Overrides.css";
+@import "https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css";
+@import "https://ecornell.s3.amazonaws.com/Codio/CSS/BS4_Overrides.css"; /* BS4 Overrides */
+
+.btn-clipboard {
+    background-image: url(https://static-assets.codio.com/client/assets/images/guides/clipboard.822a38c12e476e8c.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    position: absolute;
+    top: 5px;
+    left: 4px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.code-block {
+    position: relative;
+}
+
+.hljs-built_in {
+    margin-left: 20px;
+}
